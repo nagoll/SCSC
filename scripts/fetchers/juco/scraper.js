@@ -917,13 +917,13 @@ async function scrapeJucoSchool(school, startDate, endDate, browser, proxy) {
     // the first one that loads wins.
     let res;
     for (const url of [].concat(school.scheduleUrl)) {
-      res = await page.goto(url, {
-        // SIDEARM's composite schedule fetches game data client-side after
-        // the initial document loads — domcontentloaded fires before that
-        // data lands in the DOM. networkidle waits for it to actually settle.
-        waitUntil: 'networkidle',
-        timeout: 45_000,
-      });
+      res = await page.goto(url, { waitUntil: 'load', timeout: 45_000 });
+      // SIDEARM's composite schedule fetches game data client-side after the
+      // page loads, so give it time to settle for the markup fallback. Some
+      // pages never go quiet (LAMC timed out on Nov 27 and 29 after loading
+      // over 1 MB), and the iCal feed doesn't need a settled page, so a page
+      // that stays busy is read as it stands instead of failing the school.
+      await page.waitForLoadState('networkidle', { timeout: 20_000 }).catch(() => {});
       if (res?.ok()) break;
       console.warn(`[${school.id}] HTTP ${res ? res.status() : '(no response)'} — ${url}`);
     }
