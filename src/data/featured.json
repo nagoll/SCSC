@@ -6,34 +6,34 @@
     "description": "Skip the $200 pro tickets and catch genuine basketball at Cerritos College Falcon Stadium. Cerritos vs. Folsom Lake is free and delivers real energy.",
     "eventId": "cerritos-falcons-20261205-women-s-basketball-folsom-lake",
     "imageUrl": null,
-    "publishDate": "2026-11-29T00:00:00+00:00"
+    "publishDate": "2026-12-01T00:00:00+00:00"
   },
   {
-    "id": "gem-lamc-eagles-20261129-women-s-volleyball-santa-monica",
+    "id": "gem-lamc-eagles-20261205-women-s-volleyball-taft",
     "type": "hidden-gem",
-    "title": "Free JuCo Volleyball: LA Mission vs. Santa Monica",
-    "description": "Want competitive volleyball without spending a dime? LA Mission takes on Santa Monica at LA Mission College Athletic Complex. Free admission — just show up.",
-    "eventId": "lamc-eagles-20261129-women-s-volleyball-santa-monica",
+    "title": "Free JuCo Volleyball: LA Mission vs. Taft",
+    "description": "Western State Conference volleyball at its best. LA Mission hosts Taft — completely free to attend. Real competition, great atmosphere, zero ticket cost.",
+    "eventId": "lamc-eagles-20261205-women-s-volleyball-taft",
     "imageUrl": null,
-    "publishDate": "2026-11-29T00:00:00+00:00"
+    "publishDate": "2026-12-01T00:00:00+00:00"
   },
   {
-    "id": "gem-pomona-pitzer-sagehens-20261205-women-s-swimming-and-diving-claremont-mudd-scripps-colleges",
+    "id": "gem-occidental-tigers-20261213-women-s-basketball-chapman-university",
     "type": "hidden-gem",
-    "title": "Women's Swimming & diving: Pomona-Pitzer vs. Claremont-Mudd-Scripps Colleges",
-    "description": "Pomona-Pitzer takes on Claremont-Mudd-Scripps Colleges in women's swimming & diving at Pomona-Pitzer Athletics Complex. Competitive, fast-paced, and completely free.",
-    "eventId": "pomona-pitzer-sagehens-20261205-women-s-swimming-and-diving-claremont-mudd-scripps-colleges",
+    "title": "Basketball at Occidental: Occidental vs. Chapman University",
+    "description": "At Occidental's gorgeous Eagle Rock campus, Occidental hosts Chapman University for basketball. The setting alone makes this worth the trip — and admission is free.",
+    "eventId": "occidental-tigers-20261213-women-s-basketball-chapman-university",
     "imageUrl": null,
-    "publishDate": "2026-11-29T00:00:00+00:00"
+    "publishDate": "2026-12-01T00:00:00+00:00"
   },
   {
-    "id": "gotw-la-kings-20261129",
+    "id": "gotw-la-kings-20261210",
     "type": "game-of-week",
-    "title": "Freeway Faceoff: Kings vs. Ducks",
-    "description": "Freeway Faceoff — need we say more? Crypto.com Arena will be rocking when the Ducks roll in. Don't miss this one.",
-    "eventId": "la-kings-20261129",
+    "title": "California Cup: Kings vs. Sharks",
+    "description": "California Cup — need we say more? Crypto.com Arena will be rocking when the Sharks roll in. Don't miss this one.",
+    "eventId": "la-kings-20261210",
     "imageUrl": null,
-    "publishDate": "2026-11-29T00:00:00+00:00"
+    "publishDate": "2026-12-01T00:00:00+00:00"
   },
   {
     "id": "gotw-la-rams-20261204",
@@ -42,7 +42,7 @@
     "description": "The Kansas City Chiefs come to town for a Friday clash at SoFi Stadium. The Rams are looking to put on a show for the home crowd.",
     "eventId": "la-rams-20261204",
     "imageUrl": null,
-    "publishDate": "2026-11-29T00:00:00+00:00"
+    "publishDate": "2026-12-01T00:00:00+00:00"
   },
   {
     "id": "gotw-ucla-bruins-20261202-mens-college-basketball",
@@ -51,6 +51,6 @@
     "description": "One of the best rivalries in basketball is back. The Oregon Ducks visit Pauley Pavilion with bragging rights on the line.",
     "eventId": "ucla-bruins-20261202-mens-college-basketball",
     "imageUrl": null,
-    "publishDate": "2026-11-29T00:00:00+00:00"
+    "publishDate": "2026-12-01T00:00:00+00:00"
   }
 ]
