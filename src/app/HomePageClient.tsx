@@ -100,6 +100,21 @@ export default function HomePage({ teams, venues, events, featured }: HomePageCl
   const selectedEvent = selectedEventId ? eventsMap[selectedEventId] : null;
   const activeFilterCount = getActiveFilterCount(filters) + (nearMe.active ? 1 : 0);
 
+  // "Near Me" lives outside `filters`, so clearing has to reset both or the
+  // location filter survives and the count never returns to the full total.
+  function clearAllFilters() {
+    setFilters(DEFAULT_FILTERS);
+    setNearMe((prev) => ({
+      active: false,
+      status: 'idle',
+      lat: null,
+      lng: null,
+      radiusMiles: prev.radiusMiles,
+      source: null,
+      zipCode: null,
+    }));
+  }
+
   return (
     <div className="pb-16">
       {/* Hero Section */}
@@ -227,7 +242,7 @@ export default function HomePage({ teams, venues, events, featured }: HomePageCl
                     Showing <strong className="text-ink">{filteredEvents.length}</strong> of {allEvents.length} events
                   </span>
                   <button
-                    onClick={() => setFilters(DEFAULT_FILTERS)}
+                    onClick={clearAllFilters}
                     className="ml-auto text-xs font-medium text-burnt-orange hover:text-burnt-orange-dark"
                   >
                     Clear Filters

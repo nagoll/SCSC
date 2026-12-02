@@ -110,10 +110,21 @@ export default function FilterSidebar({
   nearMe,
   onNearMeChange,
 }: FilterSidebarProps) {
-  const activeCount = getActiveFilterCount(filters);
+  const activeCount = getActiveFilterCount(filters) + (nearMe.active ? 1 : 0);
+  const hasActiveFilters = !isFiltersEmpty(filters) || nearMe.active;
 
   const [zipInput, setZipInput] = useState(nearMe.zipCode || '');
   const [zipError, setZipError] = useState<string | null>(null);
+
+  // The desktop sidebar and mobile drawer are separate instances, and the
+  // location can also be cleared from outside (Clear Filters). Keep the zip
+  // box in step with the applied zip whenever that changes.
+  const [syncedZip, setSyncedZip] = useState(nearMe.zipCode);
+  if (nearMe.zipCode !== syncedZip) {
+    setSyncedZip(nearMe.zipCode);
+    setZipInput(nearMe.zipCode || '');
+    setZipError(null);
+  }
 
   function requestNearMe() {
     onNearMeChange({ ...nearMe, status: 'loading', active: false });
@@ -182,6 +193,38 @@ export default function FilterSidebar({
     onFiltersChange({ ...filters, [key]: newArr });
   }
 
+  const isZipLocation = nearMe.status === 'granted' && nearMe.source === 'zip';
+  const zipForm = (
+    <>
+      <form
+        onSubmit={(e) => { e.preventDefault(); submitZipCode(); }}
+        className="flex gap-1.5"
+      >
+        <input
+          type="text"
+          inputMode="numeric"
+          maxLength={5}
+          placeholder="Zip code"
+          value={zipInput}
+          onChange={(e) => {
+            setZipInput(e.target.value.replace(/\D/g, ''));
+            setZipError(null);
+          }}
+          className="w-full rounded-md border border-border bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-muted focus:border-burnt-orange focus:outline-none focus:ring-1 focus:ring-burnt-orange"
+        />
+        <button
+          type="submit"
+          className="shrink-0 rounded-md bg-navy px-3 py-2 text-xs font-medium text-white transition-colors hover:bg-navy-light"
+        >
+          Go
+        </button>
+      </form>
+      {zipError && (
+        <p className="px-1 text-xs text-burnt-orange">{zipError}</p>
+      )}
+    </>
+  );
+
   return (
     <div className="space-y-1">
       {/* Header */}
@@ -189,9 +232,12 @@ export default function FilterSidebar({
         <h3 className="font-display text-lg tracking-wide text-navy dark:text-gold uppercase">
           Filters
         </h3>
-        {!isFiltersEmpty(filters) && (
+        {hasActiveFilters && (
           <button
-            onClick={() => onFiltersChange(DEFAULT_FILTERS)}
+            onClick={() => {
+              onFiltersChange(DEFAULT_FILTERS);
+              if (nearMe.active) clearLocation();
+            }}
             className="text-xs font-medium text-burnt-orange hover:text-burnt-orange-dark"
           >
             Clear All ({activeCount})
@@ -228,46 +274,22 @@ export default function FilterSidebar({
               <div className="h-px flex-1 bg-border" />
             </div>
 
-            {/* Zip code input */}
-            <form
-              onSubmit={(e) => { e.preventDefault(); submitZipCode(); }}
-              className="flex gap-1.5"
-            >
-              <input
-                type="text"
-                inputMode="numeric"
-                maxLength={5}
-                placeholder="Zip code"
-                value={zipInput}
-                onChange={(e) => {
-                  setZipInput(e.target.value.replace(/\D/g, ''));
-                  setZipError(null);
-                }}
-                className="w-full rounded-md border border-border bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-muted focus:border-burnt-orange focus:outline-none focus:ring-1 focus:ring-burnt-orange"
-              />
-              <button
-                type="submit"
-                className="shrink-0 rounded-md bg-navy px-3 py-2 text-xs font-medium text-white transition-colors hover:bg-navy-light"
-              >
-                Go
-              </button>
-            </form>
-            {zipError && (
-              <p className="px-1 text-xs text-burnt-orange">{zipError}</p>
-            )}
+            {zipForm}
           </div>
         )}
 
         {nearMe.status === 'granted' && (
           <div className="space-y-2">
-            {/* Active location indicator */}
-            <div className="flex items-center gap-1.5 rounded-md bg-cream-dark px-2 py-1.5 text-xs text-ink-light">
-              <svg className="h-3.5 w-3.5 shrink-0 text-live-green" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-              </svg>
-              {nearMe.source === 'zip' ? `Zip: ${nearMe.zipCode}` : 'GPS location'}
-            </div>
+            {/* Active location indicator: zip stays editable, GPS shows a chip */}
+            {isZipLocation ? zipForm : (
+              <div className="flex items-center gap-1.5 rounded-md bg-cream-dark px-2 py-1.5 text-xs text-ink-light">
+                <svg className="h-3.5 w-3.5 shrink-0 text-live-green" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                </svg>
+                GPS location
+              </div>
+            )}
 
             {/* Radius selector */}
             <div className="flex gap-1">
