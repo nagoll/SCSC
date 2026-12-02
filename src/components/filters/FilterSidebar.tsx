@@ -34,7 +34,7 @@ const ENUM_FILTER_SECTIONS: EnumFilterSection[] = [
   { key: 'timeOfDay', title: 'Time of Day', labels: TIME_LABELS, defaultOpen: false },
   { key: 'dayType', title: 'Day Type', labels: DAY_TYPE_LABELS, defaultOpen: false },
   { key: 'gender', title: 'Gender', labels: GENDER_LABELS, defaultOpen: false },
-  { key: 'price', title: 'Price', labels: PRICE_LABELS, defaultOpen: false },
+  { key: 'price', title: 'Price', labels: PRICE_LABELS, defaultOpen: false, exclude: ['tbd'] },
   { key: 'area', title: 'Area', labels: AREA_LABELS, defaultOpen: false },
 ];
 
