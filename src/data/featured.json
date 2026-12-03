@@ -6,7 +6,7 @@
     "description": "Skip the $200 pro tickets and catch genuine basketball at Cerritos College Falcon Stadium. Cerritos vs. Folsom Lake is free and delivers real energy.",
     "eventId": "cerritos-falcons-20261205-women-s-basketball-folsom-lake",
     "imageUrl": null,
-    "publishDate": "2026-12-02T00:00:00+00:00"
+    "publishDate": "2026-12-03T00:00:00+00:00"
   },
   {
     "id": "gem-lamc-eagles-20261205-women-s-volleyball-taft",
@@ -15,7 +15,7 @@
     "description": "Western State Conference volleyball at its best. LA Mission hosts Taft — completely free to attend. Real competition, great atmosphere, zero ticket cost.",
     "eventId": "lamc-eagles-20261205-women-s-volleyball-taft",
     "imageUrl": null,
-    "publishDate": "2026-12-02T00:00:00+00:00"
+    "publishDate": "2026-12-03T00:00:00+00:00"
   },
   {
     "id": "gem-occidental-tigers-20261213-women-s-basketball-chapman-university",
@@ -24,7 +24,16 @@
     "description": "At Occidental's gorgeous Eagle Rock campus, Occidental hosts Chapman University for basketball. The setting alone makes this worth the trip — and admission is free.",
     "eventId": "occidental-tigers-20261213-women-s-basketball-chapman-university",
     "imageUrl": null,
-    "publishDate": "2026-12-02T00:00:00+00:00"
+    "publishDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "id": "gotw-la-clippers-20261211",
+    "type": "game-of-week",
+    "title": "Clippers vs. Houston Rockets",
+    "description": "The Houston Rockets come to town for a Friday clash at Intuit Dome. The Clippers are looking to put on a show for the home crowd.",
+    "eventId": "la-clippers-20261211",
+    "imageUrl": null,
+    "publishDate": "2026-12-03T00:00:00+00:00"
   },
   {
     "id": "gotw-la-kings-20261210",
@@ -33,7 +42,7 @@
     "description": "California Cup — need we say more? Crypto.com Arena will be rocking when the Sharks roll in. Don't miss this one.",
     "eventId": "la-kings-20261210",
     "imageUrl": null,
-    "publishDate": "2026-12-02T00:00:00+00:00"
+    "publishDate": "2026-12-03T00:00:00+00:00"
   },
   {
     "id": "gotw-la-rams-20261204",
@@ -42,15 +51,6 @@
     "description": "The Kansas City Chiefs come to town for a Friday clash at SoFi Stadium. The Rams are looking to put on a show for the home crowd.",
     "eventId": "la-rams-20261204",
     "imageUrl": null,
-    "publishDate": "2026-12-02T00:00:00+00:00"
-  },
-  {
-    "id": "gotw-ucla-bruins-20261202-mens-college-basketball",
-    "type": "game-of-week",
-    "title": "Big Ten Showdown: UCLA vs. Oregon Ducks",
-    "description": "One of the best rivalries in basketball is back. The Oregon Ducks visit Pauley Pavilion with bragging rights on the line.",
-    "eventId": "ucla-bruins-20261202-mens-college-basketball",
-    "imageUrl": null,
-    "publishDate": "2026-12-02T00:00:00+00:00"
+    "publishDate": "2026-12-03T00:00:00+00:00"
   }
 ]
