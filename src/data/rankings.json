@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-25T23:31:12.897Z",
+  "updatedAt": "2026-12-03T17:07:53.105Z",
   "polls": [
     {
       "sport": "football",
       "gender": "mens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-11-21",
+      "through": "2026-11-28",
       "source": "https://www.ncaa.com/rankings/football/fbs/associated-press",
       "ranked": [
         {
-          "teamId": "ucla-bruins",
-          "rank": 10
+          "teamId": "usc-trojans",
+          "rank": 12
         },
         {
-          "teamId": "usc-trojans",
+          "teamId": "ucla-bruins",
           "rank": 15
         }
       ]
@@ -24,16 +24,16 @@
       "gender": "mens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-11-22",
+      "through": "2026-11-29",
       "source": "https://www.ncaa.com/rankings/basketball-men/d1/di-mens-basketball-associated-press",
       "ranked": [
         {
           "teamId": "ucla-bruins",
-          "rank": 6
+          "rank": 14
         },
         {
           "teamId": "usc-trojans",
-          "rank": 18
+          "rank": 22
         }
       ]
     },
@@ -42,7 +42,7 @@
       "gender": "mens",
       "division": "d2",
       "poll": "NABC Coaches Poll",
-      "through": "2026-11-22",
+      "through": "2026-11-29",
       "source": "https://www.ncaa.com/rankings/basketball-men/d2/nabc-coaches",
       "ranked": []
     },
@@ -51,7 +51,7 @@
       "gender": "womens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-11-22",
+      "through": "2026-11-29",
       "source": "https://www.ncaa.com/rankings/basketball-women/d1/di-womens-basketball-associated-press",
       "ranked": [
         {
@@ -69,40 +69,12 @@
       "gender": "womens",
       "division": "d1",
       "poll": "AVCA Coaches Poll",
-      "through": "2026-11-22",
+      "through": "2026-11-29",
       "source": "https://www.ncaa.com/rankings/volleyball-women/d1/avca-rankings",
       "ranked": [
         {
           "teamId": "ucla-bruins",
           "rank": 25
-        }
-      ]
-    },
-    {
-      "sport": "soccer",
-      "gender": "mens",
-      "division": "d1",
-      "poll": "United Soccer Coaches Poll",
-      "through": "2026-11-08",
-      "source": "https://www.ncaa.com/rankings/soccer-men/d1/united-soccer-coaches",
-      "ranked": [
-        {
-          "teamId": "ucla-bruins",
-          "rank": 18
-        }
-      ]
-    },
-    {
-      "sport": "soccer",
-      "gender": "womens",
-      "division": "d1",
-      "poll": "IWSOC Coaches Poll",
-      "through": "2026-11-08",
-      "source": "https://www.ncaa.com/rankings/soccer-women/d1/iwsoc-coaches-poll",
-      "ranked": [
-        {
-          "teamId": "ucla-bruins",
-          "rank": 15
         }
       ]
     },
@@ -174,15 +146,6 @@
       "poll": "NCAA regional rankings",
       "through": "2026-11-14",
       "source": "https://www.ncaa.com/rankings/football/d3/regional-rankings",
-      "ranked": []
-    },
-    {
-      "sport": "volleyball",
-      "gender": "womens",
-      "division": "d3",
-      "poll": "NCAA regional rankings",
-      "through": "2026-11-08",
-      "source": "https://www.ncaa.com/rankings/volleyball-women/d3/regional-rankings",
       "ranked": []
     }
   ]
