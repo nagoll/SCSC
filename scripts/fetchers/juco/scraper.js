@@ -815,7 +815,12 @@ function parseProxyList(raw) {
 // Errors that mean the proxy (not the school's site) refused the connection.
 // Webshare residential entries map to individual home IPs, some of which are
 // offline at any moment, so these are worth retrying on another entry.
-const PROXY_CONNECTION_ERROR = /ERR_TUNNEL_CONNECTION_FAILED|ERR_PROXY_CONNECTION_FAILED|ERR_SSL_PROTOCOL_ERROR/;
+const PROXY_CONNECTION_ERROR = /ERR_TUNNEL_CONNECTION_FAILED|ERR_PROXY_CONNECTION_FAILED|ERR_SSL_PROTOCOL_ERROR|EMPTY_PAGE/;
+// A residential IP can also hand back an empty page (Citrus and Rio Hondo on
+// Dec 4: no title, 2 KB) or stall until the timeout (Mt. SAC on Dec 4 with
+// 0 KB, El Camino on Dec 3). Both loaded on the next run, so retry them on
+// another proxy too.
+const EMPTY_PAGE_BYTES = 5000;
 const PROXY_ATTEMPTS = 3;
 // Wait before each retry. A proxy outage can last close to a minute, and
 // retries 3s apart all landed inside one (9 schools lost on Oct 30, while a
@@ -846,7 +851,7 @@ async function scrapeWithProxyRetry(school, startDate, endDate, browser, proxies
       return await scrapeJucoSchool(school, startDate, endDate, browser, proxyForAttempt(proxies, idx, count, attempt));
     } catch (err) {
       const last = attempt === attempts - 1;
-      console.warn(`[${school.id}] Proxy error (attempt ${attempt + 1}/${attempts})${last ? '' : ', retrying on another proxy'}: ${err.message.split('\n')[0]}`);
+      console.warn(`[${school.id}] Load failed (attempt ${attempt + 1}/${attempts})${last ? '' : ', retrying on another proxy'}: ${err.message.split('\n')[0]}`);
       if (last) throw err;
       await new Promise(r => setTimeout(r, PROXY_RETRY_DELAYS_MS[attempt]));
     }
@@ -930,6 +935,9 @@ async function scrapeJucoSchool(school, startDate, endDate, browser, proxy) {
     if (!res?.ok()) return [];
 
     const html = await page.content();
+    if (proxy && html.length < EMPTY_PAGE_BYTES && !cheerio.load(html)('title').first().text().trim()) {
+      throw new Error(`EMPTY_PAGE: ${html.length} bytes with no title at ${page.url()}`);
+    }
     const wrongPage = wrongPageReason(school, page.url(), html);
     if (wrongPage) {
       console.warn(`[${school.id}] Wrong page, skipping: ${wrongPage}`);
@@ -964,7 +972,7 @@ async function scrapeJucoSchool(school, startDate, endDate, browser, proxy) {
   } catch (err) {
     // A dead residential IP fails the tunnel in about a second; let the caller
     // retry the school on a different proxy instead of giving up on it.
-    if (proxy && isProxyConnectionError(err)) throw err;
+    if (proxy && (isProxyConnectionError(err) || err.name === 'TimeoutError')) throw err;
     const msg = err.name === 'TimeoutError' ? 'timed out after 45s' : err.message;
     console.warn(`[${school.id}] Scrape error: ${msg}`);
     return [];
