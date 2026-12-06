@@ -1,30 +1,30 @@
 [
   {
-    "id": "gem-cerritos-falcons-20261205-women-s-basketball-folsom-lake",
+    "id": "gem-glendale-vaqueros-20261219-women-s-basketball-ventura",
     "type": "hidden-gem",
-    "title": "Free JuCo Basketball: Cerritos vs. Folsom Lake",
-    "description": "Skip the $200 pro tickets and catch genuine basketball at Cerritos College Falcon Stadium. Cerritos vs. Folsom Lake is free and delivers real energy.",
-    "eventId": "cerritos-falcons-20261205-women-s-basketball-folsom-lake",
+    "title": "Free JuCo Basketball: GCC vs. Ventura",
+    "description": "Want competitive basketball without spending a dime? GCC takes on Ventura at Glendale Community College Athletic Complex. Free admission — just show up.",
+    "eventId": "glendale-vaqueros-20261219-women-s-basketball-ventura",
     "imageUrl": null,
-    "publishDate": "2026-12-05T00:00:00+00:00"
+    "publishDate": "2026-12-06T00:00:00+00:00"
   },
   {
-    "id": "gem-lamc-eagles-20261205-women-s-volleyball-taft",
+    "id": "gem-lamc-eagles-20261206-women-s-volleyball-long-beach",
     "type": "hidden-gem",
-    "title": "Free JuCo Volleyball: LA Mission vs. Taft",
-    "description": "Western State Conference volleyball at its best. LA Mission hosts Taft — completely free to attend. Real competition, great atmosphere, zero ticket cost.",
-    "eventId": "lamc-eagles-20261205-women-s-volleyball-taft",
+    "title": "Free JuCo Volleyball: LA Mission vs. Long Beach",
+    "description": "Want competitive volleyball without spending a dime? LA Mission takes on Long Beach at LA Mission College Athletic Complex. Free admission — just show up.",
+    "eventId": "lamc-eagles-20261206-women-s-volleyball-long-beach",
     "imageUrl": null,
-    "publishDate": "2026-12-05T00:00:00+00:00"
+    "publishDate": "2026-12-06T00:00:00+00:00"
   },
   {
-    "id": "gem-mt-sac-mounties-20261205-women-s-basketball-moorpark",
+    "id": "gem-occidental-tigers-20261213-women-s-basketball-chapman-university",
     "type": "hidden-gem",
-    "title": "Basketball at Mt. SAC: Mt. SAC vs. Moorpark",
-    "description": "At Mt. SAC's world-class Hilmer Lodge Stadium, Mt. SAC hosts Moorpark for basketball. The setting alone makes this worth the trip — and admission is free.",
-    "eventId": "mt-sac-mounties-20261205-women-s-basketball-moorpark",
+    "title": "Basketball at Occidental: Occidental vs. Chapman University",
+    "description": "At Occidental's gorgeous Eagle Rock campus, Occidental hosts Chapman University for basketball. The setting alone makes this worth the trip — and admission is free.",
+    "eventId": "occidental-tigers-20261213-women-s-basketball-chapman-university",
     "imageUrl": null,
-    "publishDate": "2026-12-05T00:00:00+00:00"
+    "publishDate": "2026-12-06T00:00:00+00:00"
   },
   {
     "id": "gotw-la-chargers-20261218",
@@ -33,7 +33,7 @@
     "description": "One of the best rivalries in football is back. The San Francisco 49ers visit SoFi Stadium with bragging rights on the line.",
     "eventId": "la-chargers-20261218",
     "imageUrl": null,
-    "publishDate": "2026-12-05T00:00:00+00:00"
+    "publishDate": "2026-12-06T00:00:00+00:00"
   },
   {
     "id": "gotw-la-clippers-20261211",
@@ -42,7 +42,7 @@
     "description": "The Houston Rockets come to town for a Friday clash at Intuit Dome. The Clippers are looking to put on a show for the home crowd.",
     "eventId": "la-clippers-20261211",
     "imageUrl": null,
-    "publishDate": "2026-12-05T00:00:00+00:00"
+    "publishDate": "2026-12-06T00:00:00+00:00"
   },
   {
     "id": "gotw-la-kings-20261210",
@@ -51,6 +51,6 @@
     "description": "California Cup — need we say more? Crypto.com Arena will be rocking when the Sharks roll in. Don't miss this one.",
     "eventId": "la-kings-20261210",
     "imageUrl": null,
-    "publishDate": "2026-12-05T00:00:00+00:00"
+    "publishDate": "2026-12-06T00:00:00+00:00"
   }
 ]
