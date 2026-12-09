@@ -8,16 +8,48 @@ interface SignupBannerProps {
 
 export default function SignupBanner({ variant = 'inline' }: SignupBannerProps) {
   const [email, setEmail] = useState('');
+  const [website, setWebsite] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // beehiiv integration placeholder — will be replaced with actual embed/API
-    if (email) {
-      setSubmitted(true);
-      setEmail('');
+    if (!email || submitting) return;
+    setSubmitting(true);
+    setError(null);
+    try {
+      const res = await fetch('/api/newsletter', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, website, source: `banner-${variant}` }),
+      });
+      if (res.ok) {
+        setSubmitted(true);
+        setEmail('');
+      } else {
+        const data = (await res.json().catch(() => null)) as { error?: string } | null;
+        setError(data?.error ?? 'Something went wrong. Please try again.');
+      }
+    } catch {
+      setError('Something went wrong. Please try again.');
+    } finally {
+      setSubmitting(false);
     }
   };
+
+  const honeypot = (
+    <input
+      type="text"
+      name="website"
+      value={website}
+      onChange={(e) => setWebsite(e.target.value)}
+      tabIndex={-1}
+      autoComplete="off"
+      aria-hidden="true"
+      className="hidden"
+    />
+  );
 
   if (variant === 'sticky') {
     return (
@@ -32,6 +64,7 @@ export default function SignupBanner({ variant = 'inline' }: SignupBannerProps) 
             </span>
           ) : (
             <form onSubmit={handleSubmit} className="flex gap-2">
+              {honeypot}
               <input
                 type="email"
                 placeholder="your@email.com"
@@ -42,13 +75,15 @@ export default function SignupBanner({ variant = 'inline' }: SignupBannerProps) 
               />
               <button
                 type="submit"
-                className="rounded-md bg-burnt-orange px-4 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-burnt-orange-dark"
+                disabled={submitting}
+                className="rounded-md bg-burnt-orange px-4 py-1.5 disabled:opacity-60 text-sm font-semibold text-white transition-colors hover:bg-burnt-orange-dark"
               >
-                Subscribe
+                {submitting ? 'Subscribing…' : 'Subscribe'}
               </button>
             </form>
           )}
         </div>
+        {error && <p className="mt-2 text-center text-xs text-red-300">{error}</p>}
       </div>
     );
   }
@@ -68,6 +103,7 @@ export default function SignupBanner({ variant = 'inline' }: SignupBannerProps) 
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="mt-4 flex gap-2 sm:mx-auto sm:max-w-md">
+            {honeypot}
             <input
               type="email"
               placeholder="your@email.com"
@@ -78,12 +114,14 @@ export default function SignupBanner({ variant = 'inline' }: SignupBannerProps) 
             />
             <button
               type="submit"
-              className="rounded-md bg-burnt-orange px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-burnt-orange-dark"
+              disabled={submitting}
+              className="rounded-md bg-burnt-orange px-6 py-2.5 disabled:opacity-60 text-sm font-semibold text-white transition-colors hover:bg-burnt-orange-dark"
             >
-              Subscribe
+              {submitting ? 'Subscribing…' : 'Subscribe'}
             </button>
           </form>
         )}
+        {error && <p className="mt-2 text-sm text-red-300">{error}</p>}
         <p className="mt-3 text-xs text-white/40">
           Free. Unsubscribe anytime. No spam, just sports.
         </p>
