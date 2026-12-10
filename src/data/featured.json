@@ -6,7 +6,16 @@
     "description": "Want competitive basketball without spending a dime? GCC takes on Ventura at Glendale Community College Athletic Complex. Free admission — just show up.",
     "eventId": "glendale-vaqueros-20261219-women-s-basketball-ventura",
     "imageUrl": null,
-    "publishDate": "2026-12-09T00:00:00+00:00"
+    "publishDate": "2026-12-10T00:00:00+00:00"
+  },
+  {
+    "id": "gem-lamc-eagles-20261215-women-s-basketball-orange-coast",
+    "type": "hidden-gem",
+    "title": "Free JuCo Basketball: LA Mission vs. Orange Coast",
+    "description": "Want competitive basketball without spending a dime? LA Mission takes on Orange Coast at LA Mission College Athletic Complex. Free admission — just show up.",
+    "eventId": "lamc-eagles-20261215-women-s-basketball-orange-coast",
+    "imageUrl": null,
+    "publishDate": "2026-12-10T00:00:00+00:00"
   },
   {
     "id": "gem-occidental-tigers-20261213-women-s-basketball-chapman-university",
@@ -15,16 +24,7 @@
     "description": "At Occidental's gorgeous Eagle Rock campus, Occidental hosts Chapman University for basketball. The setting alone makes this worth the trip — and admission is free.",
     "eventId": "occidental-tigers-20261213-women-s-basketball-chapman-university",
     "imageUrl": null,
-    "publishDate": "2026-12-09T00:00:00+00:00"
-  },
-  {
-    "id": "gem-rio-hondo-roadrunners-20261219-women-s-basketball-long-beach",
-    "type": "hidden-gem",
-    "title": "Free JuCo Basketball: Rio Hondo vs. Long Beach",
-    "description": "Skip the $200 pro tickets and catch genuine basketball at Glendale Community College Athletic Complex. Rio Hondo vs. Long Beach is free and delivers real energy.",
-    "eventId": "rio-hondo-roadrunners-20261219-women-s-basketball-long-beach",
-    "imageUrl": null,
-    "publishDate": "2026-12-09T00:00:00+00:00"
+    "publishDate": "2026-12-10T00:00:00+00:00"
   },
   {
     "id": "gotw-la-chargers-20261218",
@@ -33,7 +33,7 @@
     "description": "One of the best rivalries in football is back. The San Francisco 49ers visit SoFi Stadium with bragging rights on the line.",
     "eventId": "la-chargers-20261218",
     "imageUrl": null,
-    "publishDate": "2026-12-09T00:00:00+00:00"
+    "publishDate": "2026-12-10T00:00:00+00:00"
   },
   {
     "id": "gotw-la-kings-20261210",
@@ -42,15 +42,15 @@
     "description": "California Cup — need we say more? Crypto.com Arena will be rocking when the Sharks roll in. Don't miss this one.",
     "eventId": "la-kings-20261210",
     "imageUrl": null,
-    "publishDate": "2026-12-09T00:00:00+00:00"
+    "publishDate": "2026-12-10T00:00:00+00:00"
   },
   {
-    "id": "gotw-la-rams-20261220",
+    "id": "gotw-usc-trojans-20261223-mens-college-basketball",
     "type": "game-of-week",
-    "title": "Rams vs. Dallas Cowboys",
-    "description": "The Rams host the Dallas Cowboys at SoFi Stadium this Sunday. A marquee matchup you won't want to miss.",
-    "eventId": "la-rams-20261220",
+    "title": "Big Ten Heavyweights: USC vs. Western Michigan",
+    "description": "Two of the biggest brands in college football meet. The Western Michigan come to Galen Center for a Wednesday showdown. This is appointment viewing.",
+    "eventId": "usc-trojans-20261223-mens-college-basketball",
     "imageUrl": null,
-    "publishDate": "2026-12-09T00:00:00+00:00"
+    "publishDate": "2026-12-10T00:00:00+00:00"
   }
 ]
