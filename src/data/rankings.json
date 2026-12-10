@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-03T17:07:53.105Z",
+  "updatedAt": "2026-12-10T05:35:54.291Z",
   "polls": [
     {
       "sport": "football",
       "gender": "mens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-11-28",
+      "through": "2026-12-05",
       "source": "https://www.ncaa.com/rankings/football/fbs/associated-press",
       "ranked": [
         {
@@ -24,12 +24,12 @@
       "gender": "mens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-11-29",
+      "through": "2026-12-06",
       "source": "https://www.ncaa.com/rankings/basketball-men/d1/di-mens-basketball-associated-press",
       "ranked": [
         {
           "teamId": "ucla-bruins",
-          "rank": 14
+          "rank": 12
         },
         {
           "teamId": "usc-trojans",
@@ -42,7 +42,7 @@
       "gender": "mens",
       "division": "d2",
       "poll": "NABC Coaches Poll",
-      "through": "2026-11-29",
+      "through": "2026-12-06",
       "source": "https://www.ncaa.com/rankings/basketball-men/d2/nabc-coaches",
       "ranked": []
     },
@@ -51,7 +51,7 @@
       "gender": "womens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-11-29",
+      "through": "2026-12-06",
       "source": "https://www.ncaa.com/rankings/basketball-women/d1/di-womens-basketball-associated-press",
       "ranked": [
         {
@@ -83,12 +83,12 @@
       "gender": "mens",
       "division": "all",
       "poll": "NCAA RPI",
-      "through": "2026-11-22",
+      "through": "2026-12-06",
       "source": "https://www.ncaa.com/rankings/waterpolo-men/nc/rpi",
       "ranked": [
         {
           "teamId": "ucla-bruins",
-          "rank": 2
+          "rank": 1
         },
         {
           "teamId": "usc-trojans",
@@ -115,38 +115,6 @@
           "rank": 24
         }
       ]
-    },
-    {
-      "sport": "football",
-      "gender": "mens",
-      "division": "d2",
-      "poll": "NCAA NPI",
-      "through": "2026-11-15",
-      "source": "https://www.ncaa.com/rankings/football/d2/npi-rankings",
-      "ranked": []
-    },
-    {
-      "sport": "volleyball",
-      "gender": "womens",
-      "division": "d2",
-      "poll": "NCAA NPI",
-      "through": "2026-11-15",
-      "source": "https://www.ncaa.com/rankings/volleyball-women/d2/npi-rankings",
-      "ranked": [
-        {
-          "teamId": "cal-poly-pomona-broncos",
-          "rank": 12
-        }
-      ]
-    },
-    {
-      "sport": "football",
-      "gender": "mens",
-      "division": "d3",
-      "poll": "NCAA regional rankings",
-      "through": "2026-11-14",
-      "source": "https://www.ncaa.com/rankings/football/d3/regional-rankings",
-      "ranked": []
     }
   ]
 }
