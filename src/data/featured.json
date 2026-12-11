@@ -6,7 +6,7 @@
     "description": "Want competitive basketball without spending a dime? GCC takes on Ventura at Glendale Community College Athletic Complex. Free admission — just show up.",
     "eventId": "glendale-vaqueros-20261219-women-s-basketball-ventura",
     "imageUrl": null,
-    "publishDate": "2026-12-10T00:00:00+00:00"
+    "publishDate": "2026-12-11T00:00:00+00:00"
   },
   {
     "id": "gem-lamc-eagles-20261215-women-s-basketball-orange-coast",
@@ -15,7 +15,7 @@
     "description": "Want competitive basketball without spending a dime? LA Mission takes on Orange Coast at LA Mission College Athletic Complex. Free admission — just show up.",
     "eventId": "lamc-eagles-20261215-women-s-basketball-orange-coast",
     "imageUrl": null,
-    "publishDate": "2026-12-10T00:00:00+00:00"
+    "publishDate": "2026-12-11T00:00:00+00:00"
   },
   {
     "id": "gem-occidental-tigers-20261213-women-s-basketball-chapman-university",
@@ -24,7 +24,7 @@
     "description": "At Occidental's gorgeous Eagle Rock campus, Occidental hosts Chapman University for basketball. The setting alone makes this worth the trip — and admission is free.",
     "eventId": "occidental-tigers-20261213-women-s-basketball-chapman-university",
     "imageUrl": null,
-    "publishDate": "2026-12-10T00:00:00+00:00"
+    "publishDate": "2026-12-11T00:00:00+00:00"
   },
   {
     "id": "gotw-la-chargers-20261218",
@@ -33,16 +33,16 @@
     "description": "One of the best rivalries in football is back. The San Francisco 49ers visit SoFi Stadium with bragging rights on the line.",
     "eventId": "la-chargers-20261218",
     "imageUrl": null,
-    "publishDate": "2026-12-10T00:00:00+00:00"
+    "publishDate": "2026-12-11T00:00:00+00:00"
   },
   {
-    "id": "gotw-la-kings-20261210",
+    "id": "gotw-la-lakers-20261224",
     "type": "game-of-week",
-    "title": "California Cup: Kings vs. Sharks",
-    "description": "California Cup — need we say more? Crypto.com Arena will be rocking when the Sharks roll in. Don't miss this one.",
-    "eventId": "la-kings-20261210",
+    "title": "Western Conference Clash: Lakers vs. Denver Nuggets",
+    "description": "A playoff-caliber matchup with real stakes. The Denver Nuggets come to Crypto.com Arena for a Thursday showdown. This is appointment viewing.",
+    "eventId": "la-lakers-20261224",
     "imageUrl": null,
-    "publishDate": "2026-12-10T00:00:00+00:00"
+    "publishDate": "2026-12-11T00:00:00+00:00"
   },
   {
     "id": "gotw-usc-trojans-20261223-mens-college-basketball",
@@ -51,6 +51,6 @@
     "description": "Two of the biggest brands in college football meet. The Western Michigan come to Galen Center for a Wednesday showdown. This is appointment viewing.",
     "eventId": "usc-trojans-20261223-mens-college-basketball",
     "imageUrl": null,
-    "publishDate": "2026-12-10T00:00:00+00:00"
+    "publishDate": "2026-12-11T00:00:00+00:00"
   }
 ]
