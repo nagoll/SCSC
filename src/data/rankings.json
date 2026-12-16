@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:35:54.291Z",
+  "updatedAt": "2026-12-16T22:33:02.246Z",
   "polls": [
     {
       "sport": "football",
@@ -24,16 +24,16 @@
       "gender": "mens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-12-06",
+      "through": "2026-12-13",
       "source": "https://www.ncaa.com/rankings/basketball-men/d1/di-mens-basketball-associated-press",
       "ranked": [
         {
           "teamId": "ucla-bruins",
-          "rank": 12
+          "rank": 9
         },
         {
           "teamId": "usc-trojans",
-          "rank": 22
+          "rank": 15
         }
       ]
     },
@@ -42,7 +42,7 @@
       "gender": "mens",
       "division": "d2",
       "poll": "NABC Coaches Poll",
-      "through": "2026-12-06",
+      "through": "2026-12-13",
       "source": "https://www.ncaa.com/rankings/basketball-men/d2/nabc-coaches",
       "ranked": []
     },
@@ -51,7 +51,7 @@
       "gender": "womens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-12-06",
+      "through": "2026-12-13",
       "source": "https://www.ncaa.com/rankings/basketball-women/d1/di-womens-basketball-associated-press",
       "ranked": [
         {
