@@ -936,6 +936,13 @@ async function scrapeJucoSchool(school, startDate, endDate, browser, proxy) {
 
     const html = await page.content();
     if (proxy && html.length < EMPTY_PAGE_BYTES && !cheerio.load(html)('title').first().text().trim()) {
+      // Say what the site actually sent, so a page that comes back blank on
+      // every proxy (Citrus, Harbor, LAVC and ELAC since Dec 14) can be
+      // diagnosed from the run log.
+      const headers = res.headers();
+      const body = await res.text().catch(() => '');
+      console.warn(`[${school.id}] empty page: HTTP ${res.status()}, content-type ${headers['content-type'] || '(none)'}, ` +
+        `${body.length} bytes, server ${headers.server || '(none)'}, final URL ${page.url()}, body: ${JSON.stringify(body.slice(0, 300))}`);
       throw new Error(`EMPTY_PAGE: ${html.length} bytes with no title at ${page.url()}`);
     }
     const wrongPage = wrongPageReason(school, page.url(), html);
