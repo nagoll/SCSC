@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:33:02.246Z",
+  "updatedAt": "2026-12-23T20:30:23.178Z",
   "polls": [
     {
       "sport": "football",
@@ -24,12 +24,12 @@
       "gender": "mens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-12-13",
+      "through": "2026-12-20",
       "source": "https://www.ncaa.com/rankings/basketball-men/d1/di-mens-basketball-associated-press",
       "ranked": [
         {
           "teamId": "ucla-bruins",
-          "rank": 9
+          "rank": 10
         },
         {
           "teamId": "usc-trojans",
@@ -51,7 +51,7 @@
       "gender": "womens",
       "division": "d1",
       "poll": "AP Top 25",
-      "through": "2026-12-13",
+      "through": "2026-12-20",
       "source": "https://www.ncaa.com/rankings/basketball-women/d1/di-womens-basketball-associated-press",
       "ranked": [
         {
@@ -60,7 +60,7 @@
         },
         {
           "teamId": "ucla-bruins",
-          "rank": 10
+          "rank": 14
         }
       ]
     },
@@ -69,12 +69,35 @@
       "gender": "womens",
       "division": "d1",
       "poll": "AVCA Coaches Poll",
-      "through": "2026-11-29",
+      "through": "2026-12-20",
       "source": "https://www.ncaa.com/rankings/volleyball-women/d1/avca-rankings",
+      "ranked": []
+    },
+    {
+      "sport": "soccer",
+      "gender": "mens",
+      "division": "d1",
+      "poll": "United Soccer Coaches Poll",
+      "through": "2026-12-15",
+      "source": "https://www.ncaa.com/rankings/soccer-men/d1/united-soccer-coaches",
       "ranked": [
         {
           "teamId": "ucla-bruins",
-          "rank": 25
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "sport": "soccer",
+      "gender": "womens",
+      "division": "d1",
+      "poll": "IWSOC Coaches Poll",
+      "through": "2026-12-15",
+      "source": "https://www.ncaa.com/rankings/soccer-women/d1/iwsoc-coaches-poll",
+      "ranked": [
+        {
+          "teamId": "ucla-bruins",
+          "rank": 20
         }
       ]
     },
