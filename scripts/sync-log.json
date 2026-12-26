@@ -1,6 +1,116 @@
 {
-  "lastRun": "2026-12-16T06:58:44.399Z",
+  "lastRun": "2026-12-25T19:37:09.569Z",
   "discrepancies": [
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-25T19:37:08.817Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-24T19:44:47.326Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-23T19:46:16.504Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-22T20:07:18.958Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-21T21:59:43.970Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-20T18:04:55.691Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-19T18:02:48.371Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-18T18:30:56.247Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-17T18:48:03.776Z"
+    },
+    {
+      "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
+      "existingSource": "university-scraper:lbsu",
+      "incomingSource": "espn-api:college",
+      "diffs": [
+        "dateTime: \"2027-01-01T02:00:00+00:00\" → \"2027-01-01T02:00:00.000Z\"",
+        "eventName: \"UC Irvine at Long Beach State 49ers\" → \"UC Irvine Anteaters at Long Beach State 49ers\"",
+        "venueConfidence: \"verified\" → \"likely\""
+      ],
+      "timestamp": "2026-12-16T22:02:18.580Z"
+    },
     {
       "eventId": "long-beach-state-49ers-20270101-mens-college-basketball",
       "existingSource": "university-scraper:lbsu",
@@ -1756,51 +1866,6 @@
         "dateTime: \"2026-11-14T03:00:00+00:00\" → \"2026-11-14T03:00:00.000Z\""
       ],
       "timestamp": "2026-09-19T16:51:01.910Z"
-    },
-    {
-      "eventId": "long-beach-state-49ers-20261115-womens-college-volleyball",
-      "existingSource": "espn-api",
-      "incomingSource": "espn-api:college",
-      "diffs": [
-        "dateTime: \"2026-11-15T02:00:00+00:00\" → \"2026-11-15T02:00:00.000Z\""
-      ],
-      "timestamp": "2026-09-19T16:51:01.910Z"
-    },
-    {
-      "eventId": "long-beach-state-49ers-20261121-womens-college-volleyball",
-      "existingSource": "espn-api",
-      "incomingSource": "espn-api:college",
-      "diffs": [
-        "dateTime: \"2026-11-21T03:00:00+00:00\" → \"2026-11-21T03:00:00.000Z\""
-      ],
-      "timestamp": "2026-09-19T16:51:01.910Z"
-    },
-    {
-      "eventId": "long-beach-state-49ers-20261122-womens-college-volleyball",
-      "existingSource": "espn-api",
-      "incomingSource": "espn-api:college",
-      "diffs": [
-        "dateTime: \"2026-11-22T02:00:00+00:00\" → \"2026-11-22T02:00:00.000Z\""
-      ],
-      "timestamp": "2026-09-19T16:51:01.910Z"
-    },
-    {
-      "eventId": "la-rams-20261018",
-      "existingSource": "espn-api",
-      "incomingSource": "espn-api:pro",
-      "diffs": [
-        "dateTime: \"2026-10-18T20:05:00+00:00\" → \"2026-10-18T20:05:00.000Z\""
-      ],
-      "timestamp": "2026-09-19T14:23:45.779Z"
-    },
-    {
-      "eventId": "la-lakers-20261017",
-      "existingSource": "espn-api",
-      "incomingSource": "espn-api:pro",
-      "diffs": [
-        "dateTime: \"2026-10-17T02:30:00+00:00\" → \"2026-10-17T02:30:00.000Z\""
-      ],
-      "timestamp": "2026-09-18T22:38:17.479Z"
     }
   ]
 }
