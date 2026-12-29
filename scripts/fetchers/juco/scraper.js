@@ -587,6 +587,9 @@ function parsePrestoIcs(text, school, start, end) {
 }
 
 /** Reads the composite iCal feed from inside the loaded page; null when the site doesn't serve one. */
+const ICS_ATTEMPTS = 2;
+const ICS_RETRY_DELAY_MS = 5000;
+
 async function fetchPrestoIcs(page, school, start, end) {
   const url = new URL(page.url());
   url.search = '?print=ical';
@@ -958,10 +961,20 @@ async function scrapeJucoSchool(school, startDate, endDate, browser, proxy) {
     const end = new Date(endDate);
 
     if (school.platform === 'sidearm') {
-      const feed = await fetchPrestoIcs(page, school, start, end).catch(err => {
-        console.warn(`[${school.id}] iCal feed failed: ${err.message}`);
-        return null;
-      });
+      // The in-page fetch can fail outright ("Failed to fetch") while the
+      // site's bot check is still settling: Rio Hondo Dec 19, Mt. SAC Dec 25,
+      // El Camino Dec 28, each fine the next night. The markup fallback
+      // doesn't read those pages, so give the feed one more try first.
+      let feed = null;
+      for (let attempt = 1; attempt <= ICS_ATTEMPTS; attempt++) {
+        try {
+          feed = await fetchPrestoIcs(page, school, start, end);
+          break;
+        } catch (err) {
+          console.warn(`[${school.id}] iCal feed failed (attempt ${attempt}/${ICS_ATTEMPTS}): ${err.message}`);
+          if (attempt < ICS_ATTEMPTS) await page.waitForTimeout(ICS_RETRY_DELAY_MS);
+        }
+      }
       if (feed) {
         console.log(`[${school.id}] read ${feed.length} home games from the iCal feed`);
         // The feed is the school's whole schedule, so games it no longer
