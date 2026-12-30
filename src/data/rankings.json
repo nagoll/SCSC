@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-23T20:30:23.178Z",
+  "updatedAt": "2026-12-30T23:21:49.180Z",
   "polls": [
-    {
-      "sport": "football",
-      "gender": "mens",
-      "division": "d1",
-      "poll": "AP Top 25",
-      "through": "2026-12-05",
-      "source": "https://www.ncaa.com/rankings/football/fbs/associated-press",
-      "ranked": [
-        {
-          "teamId": "usc-trojans",
-          "rank": 12
-        },
-        {
-          "teamId": "ucla-bruins",
-          "rank": 15
-        }
-      ]
-    },
     {
       "sport": "basketball",
       "gender": "mens",
@@ -42,9 +24,14 @@
       "gender": "mens",
       "division": "d2",
       "poll": "NABC Coaches Poll",
-      "through": "2026-12-13",
+      "through": "2026-12-20",
       "source": "https://www.ncaa.com/rankings/basketball-men/d2/nabc-coaches",
-      "ranked": []
+      "ranked": [
+        {
+          "teamId": "cal-poly-pomona-broncos",
+          "rank": 21
+        }
+      ]
     },
     {
       "sport": "basketball",
@@ -98,44 +85,6 @@
         {
           "teamId": "ucla-bruins",
           "rank": 20
-        }
-      ]
-    },
-    {
-      "sport": "water-polo",
-      "gender": "mens",
-      "division": "all",
-      "poll": "NCAA RPI",
-      "through": "2026-12-06",
-      "source": "https://www.ncaa.com/rankings/waterpolo-men/nc/rpi",
-      "ranked": [
-        {
-          "teamId": "ucla-bruins",
-          "rank": 1
-        },
-        {
-          "teamId": "usc-trojans",
-          "rank": 4
-        },
-        {
-          "teamId": "lmu-lions",
-          "rank": 7
-        },
-        {
-          "teamId": "long-beach-state-49ers",
-          "rank": 9
-        },
-        {
-          "teamId": "pepperdine-waves",
-          "rank": 15
-        },
-        {
-          "teamId": "csuf-titans",
-          "rank": 22
-        },
-        {
-          "teamId": "pomona-pitzer-sagehens",
-          "rank": 24
         }
       ]
     }
