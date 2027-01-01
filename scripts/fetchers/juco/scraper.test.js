@@ -49,6 +49,7 @@ describe('isProxyConnectionError', () => {
   it('matches the proxy refusing the tunnel', () => {
     expect(isProxyConnectionError(new Error('page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://x.com/composite'))).toBe(true);
     expect(isProxyConnectionError(new Error('page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://x.com/composite'))).toBe(true);
+    expect(isProxyConnectionError(new Error('page.goto: net::ERR_TIMED_OUT at https://laccathletics.com/composite'))).toBe(true);
   });
 
   it('leaves site errors and timeouts alone', () => {

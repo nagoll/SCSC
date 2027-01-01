@@ -587,6 +587,9 @@ function parsePrestoIcs(text, school, start, end) {
 }
 
 /** Reads the composite iCal feed from inside the loaded page; null when the site doesn't serve one. */
+const ICS_ATTEMPTS = 2;
+const ICS_RETRY_DELAY_MS = 5000;
+
 async function fetchPrestoIcs(page, school, start, end) {
   const url = new URL(page.url());
   url.search = '?print=ical';
@@ -815,7 +818,9 @@ function parseProxyList(raw) {
 // Errors that mean the proxy (not the school's site) refused the connection.
 // Webshare residential entries map to individual home IPs, some of which are
 // offline at any moment, so these are worth retrying on another entry.
-const PROXY_CONNECTION_ERROR = /ERR_TUNNEL_CONNECTION_FAILED|ERR_PROXY_CONNECTION_FAILED|ERR_SSL_PROTOCOL_ERROR|EMPTY_PAGE/;
+const PROXY_CONNECTION_ERROR = /ERR_TUNNEL_CONNECTION_FAILED|ERR_PROXY_CONNECTION_FAILED|ERR_SSL_PROTOCOL_ERROR|ERR_TIMED_OUT|EMPTY_PAGE/;
+// ERR_TIMED_OUT: the proxy's connection stalled (LACC on Dec 25), not a
+// Playwright TimeoutError, so it needs its own match to get a retry.
 // A residential IP can also hand back an empty page (Citrus and Rio Hondo on
 // Dec 4: no title, 2 KB) or stall until the timeout (Mt. SAC on Dec 4 with
 // 0 KB, El Camino on Dec 3). Both loaded on the next run, so retry them on
@@ -936,6 +941,13 @@ async function scrapeJucoSchool(school, startDate, endDate, browser, proxy) {
 
     const html = await page.content();
     if (proxy && html.length < EMPTY_PAGE_BYTES && !cheerio.load(html)('title').first().text().trim()) {
+      // Say what the site actually sent, so a page that comes back blank on
+      // every proxy (Citrus, Harbor, LAVC and ELAC since Dec 14) can be
+      // diagnosed from the run log.
+      const headers = res.headers();
+      const body = await res.text().catch(() => '');
+      console.warn(`[${school.id}] empty page: HTTP ${res.status()}, content-type ${headers['content-type'] || '(none)'}, ` +
+        `${body.length} bytes, server ${headers.server || '(none)'}, final URL ${page.url()}, body: ${JSON.stringify(body.slice(0, 300))}`);
       throw new Error(`EMPTY_PAGE: ${html.length} bytes with no title at ${page.url()}`);
     }
     const wrongPage = wrongPageReason(school, page.url(), html);
@@ -949,10 +961,20 @@ async function scrapeJucoSchool(school, startDate, endDate, browser, proxy) {
     const end = new Date(endDate);
 
     if (school.platform === 'sidearm') {
-      const feed = await fetchPrestoIcs(page, school, start, end).catch(err => {
-        console.warn(`[${school.id}] iCal feed failed: ${err.message}`);
-        return null;
-      });
+      // The in-page fetch can fail outright ("Failed to fetch") while the
+      // site's bot check is still settling: Rio Hondo Dec 19, Mt. SAC Dec 25,
+      // El Camino Dec 28, each fine the next night. The markup fallback
+      // doesn't read those pages, so give the feed one more try first.
+      let feed = null;
+      for (let attempt = 1; attempt <= ICS_ATTEMPTS; attempt++) {
+        try {
+          feed = await fetchPrestoIcs(page, school, start, end);
+          break;
+        } catch (err) {
+          console.warn(`[${school.id}] iCal feed failed (attempt ${attempt}/${ICS_ATTEMPTS}): ${err.message}`);
+          if (attempt < ICS_ATTEMPTS) await page.waitForTimeout(ICS_RETRY_DELAY_MS);
+        }
+      }
       if (feed) {
         console.log(`[${school.id}] read ${feed.length} home games from the iCal feed`);
         // The feed is the school's whole schedule, so games it no longer
